@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<styles>
+  <style name="shadow">
+    <a:prstGeom xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" prst="rect">
+      <a:avLst/>
+    </a:prstGeom>
+    <a:ln xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" w="15875" cmpd="sng">
+      <a:solidFill>
+        <a:schemeClr val="bg1"/>
+      </a:solidFill>
+      <a:prstDash val="solid"/>
+    </a:ln>
+    <a:effectLst xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">
+      <a:outerShdw blurRad="63500" sx="102000" sy="102000" algn="ctr" rotWithShape="0">
+        <a:prstClr val="black">
+          <a:alpha val="40000"/>
+        </a:prstClr>
+      </a:outerShdw>
+    </a:effectLst>
+  </style>
+  <style name="dashed">
+    <a:prstGeom xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" prst="rect">
+      <a:avLst/>
+    </a:prstGeom>
+    <a:noFill xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"/>
+    <a:ln xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" w="19050" cmpd="sng">
+      <a:solidFill>
+        <a:srgbClr val="94B6D2"/>
+      </a:solidFill>
+      <a:prstDash val="dash"/>
+    </a:ln>
+  </style>
+  <style name="focus">
+    <a:prstGeom xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" prst="roundRect">
+      <a:avLst>
+        <a:gd name="adj" fmla="val 10297"/>
+      </a:avLst>
+    </a:prstGeom>
+    <a:noFill xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"/>
+    <a:ln xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" w="25400">
+      <a:solidFill>
+        <a:srgbClr val="FF0000"/>
+      </a:solidFill>
+      <a:prstDash val="dash"/>
+    </a:ln>
+  </style>
+  <style name="plain">
+    <a:prstGeom xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" prst="rect">
+      <a:avLst/>
+    </a:prstGeom>
+    <a:noFill xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"/>
+  </style>
+  <style name="rule">
+    <a:prstGeom xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" prst="rect">
+      <a:avLst/>
+    </a:prstGeom>
+    <a:noFill xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main"/>
+    <a:ln xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" w="12700">
+      <a:solidFill>
+        <a:schemeClr val="accent1"/>
+      </a:solidFill>
+    </a:ln>
+  </style>
+  <style name="process">
+    <a:prstGeom xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" prst="roundRect">
+      <a:avLst/>
+    </a:prstGeom>
+    <a:solidFill xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">
+      <a:srgbClr val="E2E9F3"/>
+    </a:solidFill>
+    <a:ln xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">
+      <a:solidFill>
+        <a:srgbClr val="7D9DC5"/>
+      </a:solidFill>
+    </a:ln>
+  </style>
+  <style name="label">
+    <a:prstGeom xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" prst="roundRect">
+      <a:avLst/>
+    </a:prstGeom>
+    <a:solidFill xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">
+      <a:srgbClr val="E4E8F1"/>
+    </a:solidFill>
+    <a:ln xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main">
+      <a:noFill/>
+    </a:ln>
+  </style>
+</styles>

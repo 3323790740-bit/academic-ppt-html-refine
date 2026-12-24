@@ -1,0 +1,13 @@
+{
+  "visual_style": "anonymous academic blue-white example",
+  "canvas_px": [1920, 1080],
+  "primary": "0E34AE",
+  "outline": "4472C4",
+  "accent": "C00000",
+  "background": "FFFFFF",
+  "text": "000000",
+  "thin_border_pt": 1,
+  "default_gutter_px": 24,
+  "parallel_frames": "Apply to all equivalent blocks when framing is requested; if alternating, odd solid and even dashed by entire slide.",
+  "priority": "User's confirmed reference template and current instructions override these example tokens."
+}
